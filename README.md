@@ -3,16 +3,16 @@
 </div>  
   
 
-### <div align="center">I'm Suleyman, a full-time Junior Developer 👨‍💻 </div>  
+### <div align="center">I'm Suleyman,👨‍💻 </div>  
   
 
-- 🔭 I’m currently working on Spring Boot and Angular  
+- 🔭 I’m currently working on Python and React  
   
 
-- 🌱 I’m currently learning Java and Deep Learning   
+- 🌱 I’m currently learning Go and Deep Learning   
   
 
-- ❓ Ask me about anything related to Spring Boot   
+- ❓ Ask me about anything related to Python Fast API  
   
 
 <br/>  
