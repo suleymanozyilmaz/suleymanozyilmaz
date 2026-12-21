@@ -1,111 +1,59 @@
-<div align="center">
-<img src="https://rishavanand.github.io/static/images/greetings.gif" align="center" style="width: 100%" />
-</div>  
-  
+<h1 align="center">Hi, I'm Süleyman 👋</h1>
 
-### <div align="center">I'm Suleyman,👨‍💻 </div>  
-  
+<p align="center">
+  Software engineer in Ankara, building <b>AI-powered security tools</b>, <b>data products</b> and <b>mobile apps</b>.<br>
+  MSc coursework: wireless &amp; mobile security, blockchain, network protocols, statistical learning for big data.
+</p>
 
-- 🔭 I’m currently working on Python and React  
-  
+<p align="center">
+  <a href="https://bilezikfiyat.com"><img src="https://img.shields.io/badge/live-bilezikfiyat.com-c99a26?style=flat-square" alt="bilezikfiyat.com"></a>
+  <a href="https://linkedin.com/in/suleymanozyilmaz"><img src="https://img.shields.io/badge/LinkedIn-suleymanozyilmaz-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <img src="https://img.shields.io/badge/based%20in-Ankara%2C%20Türkiye-555?style=flat-square" alt="Ankara, Türkiye">
+</p>
 
-- 🌱 I’m currently learning Go and Deep Learning   
-  
+---
 
-- ❓ Ask me about anything related to Python Fast API  
-  
+### 🛠️ What I'm building
 
-<br/>  
+**[bilezikfiyat.com](https://bilezikfiyat.com)** &nbsp;·&nbsp; *live product*<br>
+Compares 22-karat gold bangle prices across Turkish marketplaces every five minutes. A layered scraper (TLS fingerprinting → headless browser, with block detection and backoff) feeds a FastAPI site with price history, a "what is my gold worth" calculator, daily market pages, Telegram price alerts and a daily channel.<br>
+`Python` `FastAPI` `Playwright` `SQLite` `Docker`
 
+**PhishGuard Enterprise** &nbsp;·&nbsp; *AI for the SOC*<br>
+A multi-tenant platform that analyses suspicious emails with a multi-agent AI system using a debate architecture, anonymises PII before analysis and turns the result into actionable incidents for security teams.<br>
+`FastAPI` `LangGraph` `Celery` `PostgreSQL` `Redis` `React` `TypeScript`
 
-## My Skill Set  
-<table><tr><td valign="top" width="33%">
+**DFIR SLM Fine-tune** &nbsp;·&nbsp; *research*<br>
+Fine-tuning a small language model for digital forensics and incident response tasks.<br>
+`Python`
 
+**Randevapp · OrderiQ** &nbsp;·&nbsp; *mobile*<br>
+Cross-platform Flutter apps: Randevapp for appointment booking, OrderiQ for order management.<br>
+`Flutter` `Dart` `PostgreSQL`
 
+---
 
-### Frontend  
-<div align="center">  
-<a href="https://angular.io/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/angularjs-original.svg" alt="Angular" height="50" /></a>  
-<a href="https://getbootstrap.com/docs/3.4/javascript/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/bootstrap-plain.svg" alt="Bootstrap" height="50" /></a>  
-<a href="https://en.wikipedia.org/wiki/HTML5" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/html5-original-wordmark.svg" alt="HTML5" height="50" /></a>  
-<a href="https://www.w3schools.com/css/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/css3-original-wordmark.svg" alt="CSS3" height="50" /></a>  
-<a href="https://mui.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mui.png" alt="Material UI" height="50" /></a>  
-<a href="https://www.adobe.com/in/products/illustrator.html" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/adobe_illustrator-icon.svg" alt="Illustrator" height="50" /></a>  
-</div>
+### 🧰 Toolbox
 
-</td><td valign="top" width="33%">
+<p>
+  <b>AI &amp; data</b><br>
+  <img src="https://skillicons.dev/icons?i=python,pytorch,sklearn,fastapi,postgres,redis&theme=light" alt="Python, PyTorch, scikit-learn, FastAPI, PostgreSQL, Redis">
+</p>
+<p>
+  <b>Web &amp; mobile</b><br>
+  <img src="https://skillicons.dev/icons?i=ts,react,tailwind,nodejs,flutter,dart&theme=light" alt="TypeScript, React, Tailwind, Node.js, Flutter, Dart">
+</p>
+<p>
+  <b>Infrastructure</b><br>
+  <img src="https://skillicons.dev/icons?i=docker,linux,nginx,aws,gcp,git&theme=light" alt="Docker, Linux, Nginx, AWS, Google Cloud, Git">
+</p>
 
+---
 
+### 📌 Right now
 
-### Backend  
-<div align="center">  
-<a href="https://www.java.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/java-original-wordmark.svg" alt="Java" height="50" /></a>  
-<a href="https://www.python.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/python-original.svg" alt="Python" height="50" /></a>  
-<a href="https://docs.spring.io/spring-framework/docs/3.0.x/reference/expressions.html#:~:text=The%20Spring%20Expression%20Language%20(SpEL,and%20basic%20string%20templating%20functionality." target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/springio-icon.svg" alt="Spring" height="50" /></a>  
-<a href="https://www.javascript.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/javascript-original.svg" alt="JavaScript" height="50" /></a>  
-<a href="https://www.typescriptlang.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/typescript-original.svg" alt="TypeScript" height="50" /></a>  
-<a href="https://unity.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/unity.png" alt="Unity" height="50" /></a>  
-<a href="https://nodejs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/nodejs-original-wordmark.svg" alt="Node.js" height="50" /></a>  
-<a href="https://firebase.google.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/firebase.png" alt="Firebase" height="50" /></a>  
-<a href="https://wordpress.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/wordpress.png" alt="WordPress" height="50" /></a>  
-<a href="https://woocommerce.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/woocommerce.png" alt="WooCommerce" height="50" /></a>  
-<a href="https://www.linux.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/linux-original.svg" alt="Linux" height="50" /></a>  
-<a href="https://flutter.dev/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/flutterio-icon.svg" alt="Flutter" height="50" /></a>  
-<a href="https://www.jestjs.io/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/jest.svg" alt="Jest" height="50" /></a>  
-</div>
+- 🔐 Applying LLM agents to security operations: phishing triage, forensics, incident response
+- 📈 Growing bilezikfiyat.com: new price pages, a daily Telegram channel, search traffic
+- 💬 Happy to talk about **FastAPI**, **web scraping at scale** and **AI for security**
 
-</td><td valign="top" width="33%">
-
-
-
-### DevOps  
-<div align="center">  
-<a href="https://aws.amazon.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/amazonwebservices-original-wordmark.svg" alt="AWS" height="50" /></a>  
-<a href="https://cloud.google.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/google_cloud-icon.svg" alt="GCP" height="50" /></a>  
-<a href="https://github.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" alt="Git" height="50" /></a>  
-<a href="https://about.gitlab.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/gitlab.svg" alt="GitLab" height="50" /></a>  
-<a href="https://www.docker.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/docker-original-wordmark.svg" alt="Docker" height="50" /></a>  
-</div>
-
-</td></tr></table>  
-
-<br/>  
-
-
-## Connect with me  
-<div align="center">
-<a href="https://github.com/suleymanozyilmaz" target="_blank">
-<img src=https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white alt=github style="margin-bottom: 5px;" />
-</a>
-<a href="https://linkedin.com/in/suleymanozyilmaz" target="_blank">
-<img src=https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white alt=linkedin style="margin-bottom: 5px;" />
-</a>
-<a href="https://twitter.com/ " target="_blank">
-<img src=https://img.shields.io/badge/twitter-%2300acee.svg?&style=for-the-badge&logo=twitter&logoColor=white alt=twitter style="margin-bottom: 5px;" />
-</a>  
-</div>  
-  
-
-<br/>  
-
-
-## Github Stats  
-<div align="center"><img src="https://github-readme-stats.vercel.app/api?username=suleymanozyilmaz&show_icons=true&count_private=true&hide_border=true" align="center" /></div>  
-
-<br/>  
-
-<div align="center">
-<img src="https://komarev.com/ghpvc/?username=suleymanozyilmaz&&style=flat-square" align="center" />
-</div>  
-  
-
-<br/>  
-
-<div align="center"></div>
-<br />
-
-
-<div align="center">
-<img src="https://media.giphy.com/media/bGgsc5mWoryfgKBx1u/giphy.gif" align="right" width="400" height="350">
-</div>
-
+<p align="center"><sub>Most of my work lives in private repositories. Ask me about it on <a href="https://linkedin.com/in/suleymanozyilmaz">LinkedIn</a>.</sub></p>
